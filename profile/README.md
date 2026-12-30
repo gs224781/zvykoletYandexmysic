@@ -15,7 +15,7 @@
 
 <br>
 
-[🎵 Мой главный проект](https://github.com/gs224781/zvykoletYandexmysic)  ·  [⬇️ APK (последняя версия)](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)
+[🎵 Мой главный проект](https://github.com/gs224781/zvykoletYandexmysic)  ·  [⬇️ APK v1.0.6](https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.6/default.apk)  ·  [📦 Архив кода](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)
 
 </div>
 
@@ -34,7 +34,7 @@
       <p>
         <a href="https://github.com/gs224781/zvykoletYandexmysic"><b>Открыть репозиторий →</b></a>
         &nbsp;·&nbsp;
-        <a href="https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing"><b>Скачать APK ⬇️</b></a>
+        <a href="https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.6/default.apk"><b>Скачать APK ⬇️</b></a>
       </p>
     </td>
     <td width="45%" valign="top">
