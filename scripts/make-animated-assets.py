@@ -182,7 +182,7 @@ def orb(out_gif, size=200, frames=24):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
-def release_banner(out_gif, version="1.0.7", subtitle="исправленная логика"):
+def release_banner(out_gif, version="1.0.8", subtitle="исправленная логика"):
     """Animated release banner with crisp Cyrillic title over the glass artwork."""
     tmp = tempfile.mkdtemp(prefix="ym-release-")
     try:
@@ -222,5 +222,5 @@ if __name__ == "__main__":
                    tint=(255, 200, 230))
     waveform("waveform.gif")
     orb("orb.gif")
-    release_banner("release-v1.0.7.gif", "1.0.7", "исправленная логика")
+    release_banner("release-v1.0.8.gif", "1.0.8", "исправленная логика")
     print("Done.")
