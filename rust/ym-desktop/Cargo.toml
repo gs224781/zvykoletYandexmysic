@@ -1,0 +1,9 @@
+[package]
+name = "ym-desktop"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ym-core = { path = "../ym-core" }
+tokio = { version = "1.42", features = ["rt-multi-thread", "macros", "signal"] }
+tracing-subscriber = "0.3"
