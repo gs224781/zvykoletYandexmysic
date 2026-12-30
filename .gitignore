@@ -10,6 +10,8 @@
 /android/.idea/
 *.iml
 *.keystore
+*.jks
+*.apk
 keystore.properties
 
 # Local NDK config
