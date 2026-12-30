@@ -48,8 +48,8 @@ def shimmer_banner(base_jpg, out_gif, size, frames=20, tint=(255, 220, 245)):
     tmp = tempfile.mkdtemp(prefix="ym-shimmer-")
     try:
         base = os.path.join(tmp, "base.png")
-        subprocess.run(["convert", os.path.join(ASSETS, base_jpg),
-                        "-resize", f"{w}x{h}!", base], check=True)
+        src = base_jpg if os.path.isabs(base_jpg) else os.path.join(ASSETS, base_jpg)
+        subprocess.run(["convert", src, "-resize", f"{w}x{h}!", base], check=True)
         gif_frames = []
         for i in range(frames):
             phase = i / frames
@@ -182,6 +182,39 @@ def orb(out_gif, size=200, frames=24):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def release_banner(out_gif, version="1.0.7", subtitle="исправленная логика"):
+    """Animated release banner with crisp Cyrillic title over the glass artwork."""
+    tmp = tempfile.mkdtemp(prefix="ym-release-")
+    try:
+        base = os.path.join(tmp, "labeled.png")
+        font = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+        font_reg = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+        # Glow layer (blurred separately so the artwork stays sharp)
+        glow = os.path.join(tmp, "glow.png")
+        subprocess.run(
+            ["convert", "-size", "1200x400", "xc:none",
+             "-font", font, "-pointsize", "56", "-gravity", "center",
+             "-fill", "rgba(255,71,120,0.8)", "-annotate", "+0-24", "ЗВУКОЛЁТ",
+             "-blur", "0x10", glow],
+            check=True,
+        )
+        subprocess.run(
+            ["convert", os.path.join(ASSETS, "banner.jpg"),
+             "-resize", "1200x400!", glow, "-compose", "Screen", "-composite",
+             "-font", font, "-pointsize", "56", "-gravity", "center",
+             "-fill", "white", "-annotate", "+0-24", "ЗВУКОЛЁТ",
+             "-font", font_reg, "-pointsize", "24", "-gravity", "center",
+             "-fill", "#ff8fb0", "-annotate", "+0+38", f"v{version}  ·  {subtitle}",
+             "-font", font_reg, "-pointsize", "16", "-gravity", "center",
+             "-fill", "#c9d4e8", "-annotate", "+0+74", "Rust + Liquid Glass  ·  Android",
+             base],
+            check=True,
+        )
+        shimmer_banner(base, out_gif, (1200, 400), frames=14, tint=(255, 220, 245))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 if __name__ == "__main__":
     print("Generating animated GitHub assets...")
     shimmer_banner("banner.jpg", "banner.gif", (960, 320))
@@ -189,4 +222,5 @@ if __name__ == "__main__":
                    tint=(255, 200, 230))
     waveform("waveform.gif")
     orb("orb.gif")
+    release_banner("release-v1.0.7.gif", "1.0.7", "исправленная логика")
     print("Done.")
