@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Звуколёт · Rust + Liquid Glass" width="100%" />
+<img src="assets/banner.gif" alt="Звуколёт · Rust + Liquid Glass" width="100%" />
 
 <br>
 
@@ -9,7 +9,7 @@
 **Кастомный Android-клиент Звуколёта с нативным ядром на Rust и дизайном Apple Liquid Glass**
 с математическим просчётом оптической рефракции по краям стекла.
 
-[![Rust](https://img.shields.io/badge/Rust-1.0.0-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Liquid Glass](https://img.shields.io/badge/Liquid%20Glass-ff4778?style=for-the-badge)](ui/)
@@ -17,7 +17,7 @@
 
 <br>
 
-[⬇️ **Скачать APK**](YandexMusic-Rust-LiquidGlass.apk)  ·  [📦 Releases](https://github.com/gs224781/zvykoletYandexmysic/releases)  ·  [🛠 Собрать из исходников](#-сборка-из-исходников)
+[⬇️ **Скачать APK**](YandexMusic-Rust-LiquidGlass.apk)  ·  [📦 Releases](https://github.com/gs224781/zvykoletYandexmysic/releases/latest)  ·  [🛠 Собрать из исходников](#-сборка-из-исходников)
 
 <br>
 
@@ -27,7 +27,7 @@
 
 </div>
 
----
+<img src="assets/waveform.gif" alt="Лента воспроизведения" width="100%" />
 
 > **Автор оригинала:** **[Olegu621](https://github.com/Olegu621)** · доработки, исправления, обложки, тексты и оптимизация под слабое железо — **[gs224781](https://github.com/gs224781)**.
 
@@ -54,9 +54,32 @@
 - Динамическое извлечение цветовой палитры обложек в Rust (`image`).
 - Фоновый Android `AudioPlaybackService` с `MediaSession`, управлением на экране блокировки, Bluetooth, скоростью воспроизведения (`PlaybackParams`) и 5-полосным аппаратным эквалайзером.
 
+## 🧱 Архитектура по стекам
+
+<details open>
+<summary><b>Разложено по слоям, чтобы не лагало</b></summary>
+
+| Слой | Каталог | Ответственность |
+| :---: | :--- | :--- |
+| **1. UI / Liquid Glass** | `ui/` | `index.html`, `styles.css`, `app.js`, `shader.js` — SDF-линзы, рефракция, анимации, экраны плеера |
+| **2. Главный поток / JS↔Rust** | `rust/ym-android/src/lib.rs` | JNI-мост `cdylib`, передача команд и событий без блокировки UI |
+| **3. Нативное ядро** | `rust/ym-core/src/` | `yandex_api.rs` (API), `crypto.rs` (AES-128-CTR), `server.rs` (axum + Range 206), `storage.rs`, `downloader.rs`, `musixmatch.rs`, `palette.rs`, `models.rs` |
+| **4. Android-оболочка** | `android/app/src/main/` | Kotlin: `MainActivity`, `AudioPlaybackService` (`MediaSession`), `OAuthLoginDialog`, `RustBridge` |
+| **5. Предпросмотр** | `rust/ym-desktop/` | Локальный запуск UI и отладка API без Android |
+
+Тяжёлые задачи (сетевые запросы, расшифровка, загрузки, расчёт палитр) вынесены в Rust и не блокируют отрисовку интерфейса.
+
+</details>
+
+<div align="center">
+
+<img src="assets/orb.gif" alt="Liquid Glass плеер" width="200" />
+
+</div>
+
 ## ⬇️ Установка
 
-1. Скачайте готовый подписанный APK: **[YandexMusic-Rust-LiquidGlass.apk](YandexMusic-Rust-LiquidGlass.apk)** (7,5 МБ) или из раздела [Releases](https://github.com/gs224781/zvykoletYandexmysic/releases).
+1. Скачайте готовый подписанный APK: **[YandexMusic-Rust-LiquidGlass.apk](YandexMusic-Rust-LiquidGlass.apk)** (7,5 МБ) или из раздела [Releases](https://github.com/gs224781/zvykoletYandexmysic/releases/latest).
 2. На Android включите **«Установка из неизвестных источников»** для браузера/файлового менеджера.
 3. Откройте APK, установите и войдите через Яндекс ID или OAuth-токен.
 
@@ -87,12 +110,21 @@ powershell -ExecutionPolicy Bypass -File .\scripts\build-apk.ps1
 
 Готовый APK появится в корне проекта: `YandexMusic-Rust-LiquidGlass.apk`.
 
+#### Анимированные изображения README
+
+Все баннеры — лёгкие зацикленные GIF (< 2 МБ каждый), генерируются скриптом:
+
+```bash
+python3 scripts/make-animated-assets.py
+```
+
 </details>
 
 ## 📂 Структура проекта
 
 ```text
-├── assets/            # Баннеры оформления
+├── assets/            # Анимированные GIF-баннеры, эквалайзер и стеклянная сфера
+├── docs/              # Промт для GitHub-агента по публикации релиза
 ├── rust/
 │   ├── ym-core/       # Ядро: Yandex API, AES-128-CTR прокси, Musixmatch, палитра, загрузчик, Axum сервер
 │   ├── ym-android/    # JNI-библиотека cdylib -> libym_liquid.so (arm64-v8a / armeabi-v7a)
@@ -100,17 +132,21 @@ powershell -ExecutionPolicy Bypass -File .\scripts\build-apk.ps1
 ├── ui/                # Liquid Glass фронтенд (встраивается прямо в Rust-бинарник)
 ├── android/           # Android Gradle-проект (Kotlin shell, MediaSession, OAuth WebView, Equalizer)
 └── scripts/
-    └── build-apk.ps1  # Сборка Rust NDK + подписанный Release APK
+    ├── build-apk.ps1          # Сборка Rust NDK + подписанный Release APK
+    └── make-animated-assets.py # Генерация анимированных GIF для GitHub
 ```
 
-## 📄 Лицензия
+## 📄 Лицензия и релизный промт
 
-[MIT](LICENSE) © 2026 [Olegu621](https://github.com/Olegu621)
+- [MIT](LICENSE) © 2026 [Olegu621](https://github.com/Olegu621)
+- [Промт для GitHub-агента: публикация релиза](docs/промт-для-агента-релиз.md) — правила версионирования, подписи и публикации APK как ассета релиза.
 
 ---
 
 <div align="center">
 
 ⭐ Если проект понравился — поставьте звезду или сообщите о проблеме в [Issues](https://github.com/gs224781/zvykoletYandexmysic/issues)
+
+<img src="assets/waveform.gif" alt="Анимированная волна" width="60%" />
 
 </div>
