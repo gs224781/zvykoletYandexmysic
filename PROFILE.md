@@ -22,7 +22,7 @@
 
 <br>
 
-[🎵 Мой главный проект](https://github.com/gs224781/zvykoletYandexmysic)  ·  [⬇️ Скачать APK](https://github.com/gs224781/zvykoletYandexmysic/blob/main/YandexMusic-Rust-LiquidGlass.apk)  ·  [📦 Releases](https://github.com/gs224781/zvykoletYandexmysic/releases/latest)
+[🎵 Мой главный проект](https://github.com/gs224781/zvykoletYandexmysic)  ·  [⬇️ APK (последняя версия)](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)
 
 </div>
 
@@ -41,7 +41,7 @@
       <p>
         <a href="https://github.com/gs224781/zvykoletYandexmysic"><b>Открыть репозиторий →</b></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/gs224781/zvykoletYandexmysic/blob/main/YandexMusic-Rust-LiquidGlass.apk"><b>Скачать APK ⬇️</b></a>
+        <a href="https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing"><b>Скачать APK ⬇️</b></a>
       </p>
     </td>
     <td width="45%" valign="top">

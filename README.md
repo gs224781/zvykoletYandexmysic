@@ -17,7 +17,7 @@
 
 <br>
 
-[⬇️ **Скачать APK**](YandexMusic-Rust-LiquidGlass.apk)  ·  [📦 Releases](https://github.com/gs224781/zvykoletYandexmysic/releases/latest)  ·  [🛠 Собрать из исходников](#-сборка-из-исходников)
+[⬇️ **Скачать APK**](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)  ·  [🛠 Собрать из исходников](#-сборка-из-исходников)
 
 <br>
 
@@ -77,9 +77,12 @@
 
 </div>
 
-## ⬇️ Установка
+## ⬇️ Скачать и установить
 
-1. Скачайте готовый подписанный APK: **[YandexMusic-Rust-LiquidGlass.apk](YandexMusic-Rust-LiquidGlass.apk)** (7,5 МБ) или из раздела [Releases](https://github.com/gs224781/zvykoletYandexmysic/releases/latest).
+- **APK (последняя версия):** [**Звуколёт.apk**](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)
+- **Полный архив кода (последнее состояние):** [**Звуколёт-полный.zip**](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)
+
+1. Скачайте `Звуколёт.apk` по ссылке выше.
 2. На Android включите **«Установка из неизвестных источников»** для браузера/файлового менеджера.
 3. Откройте APK, установите и войдите через Яндекс ID или OAuth-токен.
 
@@ -108,7 +111,7 @@ cargo run -p ym-desktop
 powershell -ExecutionPolicy Bypass -File .\scripts\build-apk.ps1
 ```
 
-Готовый APK появится в корне проекта: `YandexMusic-Rust-LiquidGlass.apk`.
+Готовый подписанный APK (`Звуколёт.apk`) появится в `android/app/build/outputs/apk/release/` — для публикации прикрепляйте его как **ассет релиза**, а не в код репозитория (см. [промт релиза](docs/промт-для-агента-релиз.md)).
 
 #### Анимированные изображения README
 
