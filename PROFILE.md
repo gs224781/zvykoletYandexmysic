@@ -22,7 +22,7 @@
 
 <br>
 
-[🎵 Мой главный проект](https://github.com/gs224781/zvykoletYandexmysic)  ·  [⬇️ APK v1.0.7](https://drive.google.com/file/d/1DwKI7mfRUgP-lWjSRlvewzKImWPIMGjB/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1vc0DcKJW8pl5G0gAnJdGGx5zSR6s-OEV/view?usp=sharing)
+[🎵 Мой главный проект](https://github.com/gs224781/zvykoletYandexmysic)  ·  [⬇️ APK v1.0.8](https://drive.google.com/file/d/1DwKI7mfRUgP-lWjSRlvewzKImWPIMGjB/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1vc0DcKJW8pl5G0gAnJdGGx5zSR6s-OEV/view?usp=sharing)
 
 </div>
 

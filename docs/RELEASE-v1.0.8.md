@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gs224781/zvykoletYandexmysic/main/assets/release-v1.0.7.gif" alt="Звуколёт v1.0.7" width="100%" />
+<img src="https://raw.githubusercontent.com/gs224781/zvykoletYandexmysic/main/assets/release-v1.0.8.gif" alt="Звуколёт v1.0.8" width="100%" />
 
 <br>
 
-[![Version](https://img.shields.io/badge/Версия-v1.0.7-ff4778?style=for-the-badge)](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.7)
+[![Version](https://img.shields.io/badge/Версия-v1.0.8-ff4778?style=for-the-badge)](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)
 [![Rust](https://img.shields.io/badge/Rust-core-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/gs224781/zvykoletYandexmysic/tree/main/rust)
 [![Liquid Glass](https://img.shields.io/badge/Liquid%20Glass-UI-a855f7?style=for-the-badge)](https://github.com/gs224781/zvykoletYandexmysic/tree/main/ui)
 [![Android](https://img.shields.io/badge/Android-arm64%20%2B%20armv7-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/gs224781/zvykoletYandexmysic/tree/main/android)
 
-# 🎧 Звуколёт v1.0.7
+# 🎧 Звуколёт v1.0.8
 
 **Обновление с исправленной логикой работы приложения**
 
@@ -19,9 +19,9 @@
 
 ---
 
-## ✨ Что нового в v1.0.7
+## ✨ Что нового в v1.0.8
 
-- **Исправлена логика работы приложения** — новая сборка `Звуколёт.apk` (7 817 569 байт).
+- **Исправлена логика работы приложения** — новая signed-сборка `Звуколёт.apk` (7 817 569 байт). Релиз перевыпущен под тегом v1.0.8: у опубликованного immutable-релиза v1.0.7 GitHub не даёт добавить ассеты.
 - Обновлён полный архив исходников `Звуколёт-полный.zip` (6 153 365 байт) — последнее состояние кода, соответствующее этой сборке.
 - Сохранена архитектура по стекам: интерфейс **Liquid Glass** (`ui/`) → **JNI** (`rust/ym-android`) → **нативное Rust-ядро** (`rust/ym-core`) → **Android-оболочка** (`android/`). Тяжёлые задачи не блокируют UI, приложение не лагает на слабом железе.
 
