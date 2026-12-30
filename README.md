@@ -17,7 +17,7 @@
 
 <br>
 
-[⬇️ **Скачать APK**](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)  ·  [🛠 Собрать из исходников](#-сборка-из-исходников)
+[⬇️ **Скачать APK v1.0.6**](https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.6/default.apk)  ·  [📦 Архив кода](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)  ·  [📋 Что нового](CHANGELOG.md)
 
 <br>
 
@@ -79,8 +79,9 @@
 
 ## ⬇️ Скачать и установить
 
-- **APK (последняя версия):** [**Звуколёт.apk**](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)
+- **APK (последняя версия, v1.0.6):** [**Звуколёт.apk**](https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.6/default.apk) · [зеркало в Google Drive](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)
 - **Полный архив кода (последнее состояние):** [**Звуколёт-полный.zip**](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing)
+- **Что изменилось:** [CHANGELOG.md](CHANGELOG.md)
 
 1. Скачайте `Звуколёт.apk` по ссылке выше.
 2. На Android включите **«Установка из неизвестных источников»** для браузера/файлового менеджера.
