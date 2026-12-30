@@ -1,30 +1,98 @@
+<div align="center">
+
+<img src="assets/banner.jpg" alt="Звуколёт · Rust + Liquid Glass" width="100%" />
+
+<br>
+
 # Звуколёт · Rust + Liquid Glass
 
-Кастомный Android-клиент **Звуколёта** с нативным ядром на **Rust** (`arm64-v8a` + `armeabi-v7a`) и дизайном **Apple Liquid Glass** с математическим просчётом оптической рефракции по краям стекла.
+**Кастомный Android-клиент Звуколёта с нативным ядром на Rust и дизайном Apple Liquid Glass**
+с математическим просчётом оптической рефракции по краям стекла.
 
-> Автор: **[Olegu621](https://github.com/Olegu621)** я только доработал починил много чего а также оптимизировал под слабое железо · Скачать готовый APK можно в разделе [**Releases**](https://github.com/gs224781/zvykoletYandexmysic/releases).
+[![Rust](https://img.shields.io/badge/Rust-1.0.0-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Liquid Glass](https://img.shields.io/badge/Liquid%20Glass-ff4778?style=for-the-badge)](ui/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-fed42b?style=for-the-badge&logo=license&logoColor=black)](LICENSE)
 
-## Особенности
+<br>
 
-- **Оптический Liquid Glass без обводки**:
-  - Процедурная SDF-карта нормалей закруглённой линзы (`feImage` + `feDisplacementMap`): центр стекла чистый (`blur 1.0px`, затемнение `30%`), а по краям (`scale 39`) фон физически преломляется.
-  - Сферическая купольная линза по всей площади кнопок плеера и мягкая светящаяся глоу-точка за центральной сквиркл-кнопкой Play/Pause в динамическом цвете обложки.
-  - Калибровка стекла доступна в Настройках.
-- **Привычный UX Звуколёта**:
-  - Главная с полноэкранным само-переливающимся кольцом **«Моя волна»**, шторкой «Настроить» (настроение/характер) и строкой `Далее будут: ...`.
-  - «Для вас», «Новые релизы», «Чарт», «Обзор / Поиск», «Коллекция» с локальным поиском внутри «Мне нравится» и без раздела «Дети».
-  - Полноэкранный плеер с атмосферным фоном в цветах обложки, bokeh-частицами, вертикальным бегунком прогресса, скоростью `0.75x–2x`, синхронным караоке-текстом и очередью.
-- **Нативное Rust-ядро (`rust/ym-core` + `rust/ym-android`)**:
-  - Клиент музыкального API (`reqwest` + `rustls`), встроенный вход через OAuth (Яндекс ID) WebView и вход по OAuth-токену.
-  - Потоковое AES-128-CTR декодирование (`encraw`) и локальный HTTP-прокси с поддержкой `Range 206` (включая Lossless FLAC / 320 kbps согласно правам аккаунта).
-  - Офлайн-загрузчик треков, альбомов и плейлистов с ID3v2-тегами и обложками.
-  - Синхронизированные тексты песен (включая русский и английский).
-  - Динамическое извлечение цветовой палитры обложек в Rust (`image`).
-  - Фоновый Android `AudioPlaybackService` с `MediaSession`, управлением на экране блокировки, Bluetooth, скоростью воспроизведения (`PlaybackParams`) и 5-полосным аппаратным эквалайзером.
+[⬇️ **Скачать APK**](YandexMusic-Rust-LiquidGlass.apk)  ·  [📦 Releases](https://github.com/gs224781/zvykoletYandexmysic/releases)  ·  [🛠 Собрать из исходников](#-сборка-из-исходников)
 
-## Структура проекта
+<br>
+
+| 🦀 Нативное Rust-ядро | 🪟 Оптический Liquid Glass | 📱 Для слабого железа |
+| :---: | :---: | :---: |
+| `arm64-v8a` + `armeabi-v7a` | SDF-линзы и рефракция | Оптимизации и стабильность |
+
+</div>
+
+---
+
+> **Автор оригинала:** **[Olegu621](https://github.com/Olegu621)** · доработки, исправления, обложки, тексты и оптимизация под слабое железо — **[gs224781](https://github.com/gs224781)**.
+
+## ✨ Особенности
+
+### 🪟 Оптический Liquid Glass без обводки
+
+- Процедурная SDF-карта нормалей закруглённой линзы (`feImage` + `feDisplacementMap`): центр стекла чистый (`blur 1.0px`, затемнение `30%`), а по краям (`scale 39`) фон физически преломляется.
+- Сферическая купольная линза по всей площади кнопок плеера и мягкая светящаяся глоу-точка за центральной сквиркл-кнопкой Play/Pause в динамическом цвете обложки.
+- Калибровка стекла доступна в Настройках.
+
+### 🎧 Привычный UX Звуколёта
+
+- Главная с полноэкранным само-переливающимся кольцом **«Моя волна»**, шторкой «Настроить» (настроение/характер) и строкой `Далее будут: ...`.
+- «Для вас», «Новые релизы», «Чарт», «Обзор / Поиск», «Коллекция» с локальным поиском внутри «Мне нравится» и без раздела «Дети».
+- Полноэкранный плеер с атмосферным фоном в цветах обложки, bokeh-частицами, вертикальным бегунком прогресса, скоростью `0.75x–2x`, синхронным караоке-текстом и очередью.
+
+### 🦀 Нативное Rust-ядро
+
+- Клиент музыкального API (`reqwest` + `rustls`), вход через OAuth (Яндекс ID) в WebView и вход по OAuth-токену.
+- Потоковое AES-128-CTR декодирование (`encraw`) и локальный HTTP-прокси с поддержкой `Range 206` (включая Lossless FLAC / 320 kbps согласно правам аккаунта).
+- Офлайн-загрузчик треков, альбомов и плейлистов с ID3v2-тегами и обложками.
+- Синхронизированные тексты песен (включая русский и английский).
+- Динамическое извлечение цветовой палитры обложек в Rust (`image`).
+- Фоновый Android `AudioPlaybackService` с `MediaSession`, управлением на экране блокировки, Bluetooth, скоростью воспроизведения (`PlaybackParams`) и 5-полосным аппаратным эквалайзером.
+
+## ⬇️ Установка
+
+1. Скачайте готовый подписанный APK: **[YandexMusic-Rust-LiquidGlass.apk](YandexMusic-Rust-LiquidGlass.apk)** (7,5 МБ) или из раздела [Releases](https://github.com/gs224781/zvykoletYandexmysic/releases).
+2. На Android включите **«Установка из неизвестных источников»** для браузера/файлового менеджера.
+3. Откройте APK, установите и войдите через Яндекс ID или OAuth-токен.
+
+<details>
+<summary><b>🛠 Сборка из исходников</b></summary>
+
+#### Требования
+
+- Rust (`rustup target add aarch64-linux-android armv7-linux-androideabi`)
+- Android SDK (API 34) + Android NDK 26+
+- JDK 17 + Gradle 8.9
+
+#### Локальный запуск предпросмотра (Windows / Linux / macOS)
+
+```bash
+cargo run -p ym-desktop
+# Открой http://127.0.0.1:18473
+```
+
+#### Сборка Android APK
+
+1. Скопируйте `.cargo/config.toml.example` в `.cargo/config.toml` и укажите путь к вашему Android NDK.
+2. Запустите:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\build-apk.ps1
+```
+
+Готовый APK появится в корне проекта: `YandexMusic-Rust-LiquidGlass.apk`.
+
+</details>
+
+## 📂 Структура проекта
 
 ```text
+├── assets/            # Баннеры оформления
 ├── rust/
 │   ├── ym-core/       # Ядро: Yandex API, AES-128-CTR прокси, Musixmatch, палитра, загрузчик, Axum сервер
 │   ├── ym-android/    # JNI-библиотека cdylib -> libym_liquid.so (arm64-v8a / armeabi-v7a)
@@ -35,27 +103,14 @@
     └── build-apk.ps1  # Сборка Rust NDK + подписанный Release APK
 ```
 
-## Сборка из исходников
+## 📄 Лицензия
 
-### Требования
-- Rust (`rustup target add aarch64-linux-android armv7-linux-androideabi`)
-- Android SDK (API 34) + Android NDK 26+
-- JDK 17 + Gradle 8.9
+[MIT](LICENSE) © 2026 [Olegu621](https://github.com/Olegu621)
 
-### Локальный запуск предпросмотра (Windows / Linux / macOS)
-```bash
-cargo run -p ym-desktop
-# Открой http://127.0.0.1:18473
-```
+---
 
-### Сборка Android APK
-1. Скопируй `.cargo/config.toml.example` в `.cargo/config.toml` и укажи путь к своему Android NDK.
-2. Запусти:
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\build-apk.ps1
-```
-Готовый APK появится в корне проекта: `YandexMusic-Rust-LiquidGlass.apk`.
+<div align="center">
 
-## Лицензия
+⭐ Если проект понравился — поставьте звезду или сообщите о проблеме в [Issues](https://github.com/gs224781/zvykoletYandexmysic/issues)
 
-[MIT](LICENSE) © 2026 
+</div>
