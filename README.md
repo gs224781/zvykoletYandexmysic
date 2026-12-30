@@ -17,7 +17,7 @@
 
 <br>
 
-[⬇️ **Скачать APK v1.0.6**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  ·  [📦 Архив кода](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  ·  [📋 Что нового](CHANGELOG.md)
+[⬇️ **Скачать APK v1.0.6**](https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.8/default.apk)  ·  [📦 Архив кода](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  ·  [📋 Что нового](CHANGELOG.md)
 
 <br>
 
@@ -73,7 +73,7 @@
 
 ## ⬇️ Скачать и установить
 
-- **APK (последняя версия, v1.0.6 · исправленная логика):** [**Звуколёт.apk**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  · [релиз v1.0.6](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)
+- **APK (последняя версия, v1.0.6 · исправленная логика):** [**Звуколёт.apk**](https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.8/default.apk)  · [релиз v1.0.6](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)
 - **Полный архив кода (последнее состояние):** [**Звуколёт-полный.zip**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8) 
 - **Что изменилось:** [CHANGELOG.md](CHANGELOG.md)
 
