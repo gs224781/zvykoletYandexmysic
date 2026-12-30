@@ -27,7 +27,7 @@
 
 </div>
 
-<img src="assets/waveform.gif" alt="Лента воспроизведения" width="100%" />
+<img src="assets/wave-smooth.gif" alt="Лента воспроизведения" width="100%" />
 
 > **Автор оригинала:** **[Olegu621](https://github.com/Olegu621)** · доработки, исправления, обложки, тексты и оптимизация под слабое железо — **[gs224781](https://github.com/gs224781)**.
 
@@ -144,6 +144,6 @@ python3 scripts/make-animated-assets.py
 
 ⭐ Если проект понравился — поставьте звезду или сообщите о проблеме в [Issues](https://github.com/gs224781/zvykoletYandexmysic/issues)
 
-<img src="assets/waveform.gif" alt="Анимированная волна" width="60%" />
+<img src="assets/wave-smooth.gif" alt="Анимированная волна" width="60%" />
 
 </div>
