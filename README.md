@@ -71,12 +71,6 @@
 
 </details>
 
-<div align="center">
-
-<img src="assets/orb.gif" alt="Liquid Glass плеер" width="200" />
-
-</div>
-
 ## ⬇️ Скачать и установить
 
 - **APK (последняя версия, v1.0.6 · исправленная логика):** [**Звуколёт.apk**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  · [релиз v1.0.6](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)
