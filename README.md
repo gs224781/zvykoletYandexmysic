@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/release-v1.0.8.gif" alt="Звуколёт v1.0.8 · исправленная логика" width="100%" />
+<img src="assets/release-v1.0.6.gif" alt="Звуколёт v1.0.6 · исправленная логика" width="100%" />
 
 <br>
 
@@ -17,7 +17,7 @@
 
 <br>
 
-[⬇️ **Скачать APK v1.0.8**](https://drive.google.com/file/d/1DwKI7mfRUgP-lWjSRlvewzKImWPIMGjB/view?usp=sharing)  ·  [📦 Архив кода](https://drive.google.com/file/d/1vc0DcKJW8pl5G0gAnJdGGx5zSR6s-OEV/view?usp=sharing)  ·  [📋 Что нового](CHANGELOG.md)
+[⬇️ **Скачать APK v1.0.6**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  ·  [📦 Архив кода](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  ·  [📋 Что нового](CHANGELOG.md)
 
 <br>
 
@@ -79,8 +79,8 @@
 
 ## ⬇️ Скачать и установить
 
-- **APK (последняя версия, v1.0.8 · исправленная логика):** [**Звуколёт.apk**](https://drive.google.com/file/d/1DwKI7mfRUgP-lWjSRlvewzKImWPIMGjB/view?usp=sharing) — 7 817 569 байт · [релиз v1.0.8](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)
-- **Полный архив кода (последнее состояние):** [**Звуколёт-полный.zip**](https://drive.google.com/file/d/1vc0DcKJW8pl5G0gAnJdGGx5zSR6s-OEV/view?usp=sharing) — 6 153 365 байт
+- **APK (последняя версия, v1.0.6 · исправленная логика):** [**Звуколёт.apk**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)  · [релиз v1.0.6](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8)
+- **Полный архив кода (последнее состояние):** [**Звуколёт-полный.zip**](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8) 
 - **Что изменилось:** [CHANGELOG.md](CHANGELOG.md)
 
 1. Скачайте `Звуколёт.apk` по ссылке выше.

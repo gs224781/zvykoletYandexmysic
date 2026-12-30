@@ -1,15 +1,11 @@
 # История изменений · Звуколёт
 
-## v1.0.8
-
-- **Исправлена логика работы приложения** — новая подписанная сборка `Звуколёт.apk` (7 817 569 байт). Релиз перевыпущен как v1.0.8: тег v1.0.7 занят опубликованным immutable-релизом без ассетов, GitHub не позволяет ни добавить к нему APK, ни повторно использовать тег.
-- Обновлён полный архив кода `Звуколёт-полный.zip` (6 153 365 байт), соответствующий этой сборке.
-- Сохранена архитектура по стекам (`ui/` → `rust/ym-android` → `rust/ym-core` → `android/`) без блокировки главного потока.
-- Скачивание: [Звуколёт.apk](https://drive.google.com/file/d/1DwKI7mfRUgP-lWjSRlvewzKImWPIMGjB/view?usp=sharing) · [Звуколёт-полный.zip](https://drive.google.com/file/d/1vc0DcKJW8pl5G0gAnJdGGx5zSR6s-OEV/view?usp=sharing).
-
 ## v1.0.6
 
-- Опубликован релиз с APK в ассетах GitHub (7 817 813 байт), оформлены описание установки, CHANGELOG и ссылки на исходники.
+- **Исправлена логика работы приложения** — обновлённая сборка `1.0.6`, подписанный `Звуколёт.apk`.
+- **Исходный код в том же релизе** — `Звуколёт-полный.zip` прикреплён ассетом рядом с APK.
+- Сохранена архитектура по стекам (`ui/` → `rust/ym-android` → `rust/ym-core` → `android/`) без блокировки главного потока.
+- Скачивание: [Звуколёт v1.0.6](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8) — оба файла в разделе **Assets** этого релиза.
 
 ## v1.0.5
 
@@ -29,8 +25,8 @@
 
 ### Скачивание
 
-- APK: ассет `Звуколёт.apk` в этом релизе (или [зеркало в Google Drive](https://drive.google.com/file/d/1crULWbMfVUXrH4qmAQ5Qryc_hJ_CM53H/view?usp=sharing)).
-- Полный архив кода: [Звуколёт-полный.zip](https://drive.google.com/file/d/1q7zhCCtVN7Vh1MzzFzKwbl-D4srrr1Mk/view?usp=sharing).
+- APK: ассет `Звуколёт.apk` в этом релизе.
+- Полный архив кода: [Звуколёт-полный.zip](https://github.com/gs224781/zvykoletYandexmysic/releases/tag/v1.0.8).
 
 ### Установка
 
