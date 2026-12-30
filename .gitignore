@@ -1,0 +1,30 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Local runtime data, caches, and auth tokens
+/.ym-data/
+/.ym-liquid-data/
+**/auth.json
+
+# Signing keys and built APKs (published via GitHub Releases)
+*.keystore
+*.jks
+*.apk
+
+# Local NDK paths (use .cargo/config.toml.example)
+/.cargo/config.toml
+/android/local.properties
+
+# Android Gradle & compiled JNI libs
+/android/.gradle/
+/android/.kotlin/
+/android/build/
+/android/app/build/
+/android/app/src/main/jniLibs/
+/android/.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db

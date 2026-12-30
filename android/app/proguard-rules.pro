@@ -1,0 +1,2 @@
+-keep class ru.olegu621.yandexmusic.RustBridge { *; }
+-keep class ru.olegu621.yandexmusic.MainActivity$JsBridge { *; }
