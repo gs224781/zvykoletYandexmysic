@@ -2,7 +2,7 @@
 
 Кастомный Android-клиент **Звуколёта** с нативным ядром на **Rust** (`arm64-v8a` + `armeabi-v7a`) и дизайном **Apple Liquid Glass** с математическим просчётом оптической рефракции по краям стекла.
 
-> Автор: **[Olegu621](https://github.com/Olegu621)** я только доработал починил много чего а также оптимизировал под слабое железо · Скачать готовый APK можно в разделе [**Releases**](https://github.com/Olegu621/yandex-music-liquid-rust/releases/latest).
+> Автор: **[Olegu621](https://github.com/Olegu621)** я только доработал починил много чего а также оптимизировал под слабое железо · Скачать готовый APK можно в разделе [**Releases**](https://github.com/gs224781/zvykoletYandexmysic/releases).
 
 ## Особенности
 
@@ -58,4 +58,4 @@ powershell -ExecutionPolicy Bypass -File .\scripts\build-apk.ps1
 
 ## Лицензия
 
-[MIT](LICENSE) © 2026 [Olegu621](https://github.com/Olegu621)
+[MIT](LICENSE) © 2026 
