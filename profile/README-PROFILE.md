@@ -39,6 +39,8 @@
     </td>
     <td width="45%" valign="top">
       <img src="https://raw.githubusercontent.com/gs224781/zvykoletYandexmysic/main/assets/project-banner.gif" alt="Звуколёт · Liquid Glass" width="100%" />
+      <br>
+      <img src="https://raw.githubusercontent.com/gs224781/zvykoletYandexmysic/main/assets/icons-strip.gif" alt="Значки Звуколёта: винил, нота и сердце" width="100%" />
     </td>
   </tr>
 </table>
